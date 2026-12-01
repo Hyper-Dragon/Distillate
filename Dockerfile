@@ -4,7 +4,7 @@
 # Built on the native architecture of the builder and cross-compiled to
 # TARGETARCH. .NET publishes RID-specific output without executing it, so an
 # amd64 host produces a correct arm64 app without QEMU.
-FROM --platform=$BUILDPLATFORM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM --platform=$BUILDPLATFORM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 ARG TARGETARCH
 ARG DISTILLATE_BUILD=dev
 WORKDIR /src
